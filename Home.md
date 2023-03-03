@@ -1,1 +1,2 @@
-Welcome to the saron wiki!
+Välkommen till Saron Wiki
+Här tänker jag beskriva installation
